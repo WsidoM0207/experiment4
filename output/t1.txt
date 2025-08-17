@@ -1,0 +1,16 @@
+f()
+{
+  int x,y,a,b;
+  read(a,b);
+  x=a-b;
+  write(x);
+  y=a/b;
+  write(y);
+  return;
+}
+
+main()
+{
+  f();
+  return;
+}
